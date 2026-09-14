@@ -24,6 +24,29 @@
                 },
                 "\nを持っている人のみが開けます。"
             ]
+        },
+        {
+            "type": "minecraft:plain_message",
+            "contents": [
+                {
+                    "text": "データパックのお問い合わせはこちらからお願いします。\n"
+                },
+                {
+                    "text": "https://minecraft-mcworld.com/173924/",
+                    "color": "aqua",
+                    "underlined": true,
+                    "click_event": {
+                        "action": "open_url",
+                        "url": "https://minecraft-mcworld.com/173924/"
+                    },
+                    "hover_event": {
+                        "action": "show_text",
+                        "value": {
+                            "text": "クリックで「クラフターズコロニー」の配布ページへ飛びます。"
+                        }
+                    }
+                }
+            ]
         }
     ],
     "can_close_with_escape": true,
