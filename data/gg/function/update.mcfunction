@@ -12,3 +12,4 @@
 execute if entity @s[advancements={gg:player_init=false}] run return 0
 
 # 1.4 ---------------------------------------------
+# 1.5 ---------------------------------------------
